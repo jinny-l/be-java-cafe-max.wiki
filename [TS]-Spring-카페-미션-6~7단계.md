@@ -21,6 +21,8 @@ runtimeOnly 'mysql:mysql-connector-java:8.0.28'
 ```
 - 상세 내용은 [블로그](https://velog.io/@jinny-l/Spring-MySQL-%EC%97%B0%EB%8F%99-Production-Test-%ED%99%98%EA%B2%BD#2-buildgradle%EC%97%90-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%84%A4%EC%A0%95)에 별도로 정리해둠
 
+<br/>
+
 ## ✔️ 테스트 환경 DataSource 인식 오류
 
 ### 상황:
@@ -35,7 +37,7 @@ runtimeOnly 'mysql:mysql-connector-java:8.0.28'
 
 ```java
 @JdbcTest
-@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.*NONE*)
+@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
 class Test {
 }
 ```
