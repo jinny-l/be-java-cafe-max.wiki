@@ -1,4 +1,4 @@
-## Template 경로 매핑이 안되는 이슈
+## ✔️ Template 경로 매핑이 안되는 이슈
 #### 문제:
 - `cannot resolve mvc view 'index'` 이슈 발생
 
